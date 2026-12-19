@@ -25,4 +25,4 @@ Each dataset includes three HeLa8 RAW files and the corresponding pGlyco 3.1 ide
 
 ## GUI Operation Usage
 
-Please read “Manual for ApuQuant.pdf” to learn the usage of ApuQuant after downloading and decompressing the latest version of ApuQuant.
+Please read “Manual for pGlycompare.pdf” to learn the usage of pGlycompare after downloading and decompressing the latest version of pGlycompare.
