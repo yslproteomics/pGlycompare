@@ -23,6 +23,6 @@ Each dataset includes three HeLa8 RAW files and the corresponding pGlyco 3.1 ide
 - **Memory** — Adjust the number of parallel processes to fit the available RAM. Use fewer processes if memory is limited.
 - **Storage** — Each demo is approximately 2.1 GB compressed and 2.9 GB extracted. Allow additional space for the software, temporary files, and results.
 
-# GUI Operation Usage
+## GUI Operation Usage
 
 Please read “Manual for ApuQuant.pdf” to learn the usage of ApuQuant after downloading and decompressing the latest version of ApuQuant.
