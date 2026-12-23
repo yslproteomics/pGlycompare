@@ -10,6 +10,8 @@ pGlycompare is a glycoproteomics data analysis tool that reads identification re
 
 [Download the demo datasets from Google Drive](https://drive.google.com/drive/folders/1raSZlhGMgJrZ8deIpj1qBITv27f5yd3Q).
 
+The demo dataset has been deposited to the [ProteomeXchange Consortium](https://proteomecentral.proteomexchange.org) via the iProX partner repository. You can [download the demo dataset](https://www.iprox.cn/page/project.html?id=IPX0022188000) for testing and using pGlycompare.
+
 Each dataset includes three HeLa8 RAW files and the corresponding pGlyco 3.1 identification results. You can run either demo without repeating the database search.
 
 | Dataset | Samples | Quantitation setting |
