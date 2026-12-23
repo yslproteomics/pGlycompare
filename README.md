@@ -1,6 +1,6 @@
 # pGlycompare
 
-**Please download the latest version of ApuQuant in the release area on the right.**
+**Please download the latest version of pGlycompare in the release area on the right.**
 
 ## Overview
 
